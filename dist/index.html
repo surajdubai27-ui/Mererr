@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="hi-Latn-IN" dir="ltr" data-lang="hinglish">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Static head = Hinglish default (what crawlers / no-JS see). i18n.js updates these on language change. -->
+  <title>Pitara — Apps aur games, ek hi jagah</title>
+  <meta name="description" content="Apni pasand ke apps aur games discover karo, wishlist banao aur developer ban kar Pitara par publish karo.">
+  <meta property="og:site_name" content="Pitara">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pitara — Apps aur games, ek hi jagah">
+  <meta property="og:description" content="Apni pasand ke apps aur games discover karo, wishlist banao aur developer ban kar Pitara par publish karo.">
+  <meta property="og:locale" content="hi_IN">
+  <meta name="theme-color" content="#0c0e14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='30%25' r='75%25'%3E%3Cstop offset='0' stop-color='%23fff6dc'/%3E%3Cstop offset='.45' stop-color='%23ffb347'/%3E%3Cstop offset='1' stop-color='%23ff5e87'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+  <script src="js/early.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="canonical" href="https://example.com/">
+  <link rel="alternate" hreflang="hi-Latn-IN" href="https://example.com/" data-i18n-alt>
+  <link rel="alternate" hreflang="en-IN" href="https://example.com/en/" data-i18n-alt>
+  <link rel="alternate" hreflang="hi-IN" href="https://example.com/hi/" data-i18n-alt>
+  <link rel="alternate" hreflang="x-default" href="https://example.com/" data-i18n-alt>
+  <meta property="og:url" content="https://example.com/">
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" id="skip-link" data-i18n="a11y.skip">Seedha main content par jao</a>
+
+  <header class="header">
+    <div class="header__bar container">
+      <a class="logo" href="#/home" aria-label="Pitara"><span class="logo__mark" aria-hidden="true"></span><span class="wordmark" aria-hidden="true" data-no-i18n><span class="wm wm--a" data-no-i18n>Suraj Hub</span><span class="wm wm--b" data-no-i18n>Pitara</span></span></a>
+
+      <nav class="nav" id="site-nav" data-i18n-attr="aria-label:a11y.main_nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#/home" data-nav="home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#/home/apps" data-nav="home/apps" data-i18n="nav.apps">Apps</a></li>
+          <li><a href="#/home/games" data-nav="home/games" data-i18n="nav.games">Games</a></li>
+          <li><a href="#/studio" data-nav="studio" data-i18n="nav.studio">Modding Studio</a></li>
+          <li><a href="#/developer" data-nav="developer" data-i18n="nav.developers">Developers</a></li>
+          <li><a href="#/discover" data-nav="discover" data-i18n="disc.nav">Discover</a></li>
+          <li data-user-only hidden><a href="#/analytics" data-nav="analytics" data-i18n="ana.nav">Analytics</a></li>
+          <li data-user-only hidden><a href="#/collections" data-nav="collections" data-i18n="coll.nav">Collections</a></li>
+          <li><a href="#/help" data-nav="help" data-i18n="nav.help">Help</a></li>
+        </ul>
+        <div class="nav__auth">
+          <a class="btn btn--ghost" href="#/login" data-i18n="nav.login" data-guest>Login</a>
+          <a class="btn btn--primary" href="#/login/signup" data-i18n="nav.signup" data-guest>Sign up</a>
+          <span class="nav__user" id="nav-user" hidden></span>
+          <button type="button" class="btn btn--ghost" id="logout-btn" data-i18n="auth.logout" hidden>Logout</button>
+        </div>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang" data-lang-switcher></div>
+        <a class="icon-btn" id="bell" href="#/notifications">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bell"/></svg>
+          <span class="badge" id="bell-count" aria-hidden="true" hidden></span>
+        </a>
+        <a class="icon-btn" href="#/wishlist" data-i18n-attr="aria-label:nav.wishlist;title:nav.wishlist" aria-label="Wishlist" title="Wishlist">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg>
+        </a>
+        <div class="header__auth">
+          <a class="btn btn--ghost" href="#/login" data-i18n="nav.login">Login</a>
+          <a class="btn btn--primary" href="#/login/signup" data-i18n="nav.signup">Sign up</a>
+        </div>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container"><p class="panel" id="verify-banner" role="status" hidden></p></div>
+
+    <!-- ============ HOME ============ -->
+    <section class="view" data-view="home" hidden>
+      <div class="hero container">
+        <div class="sun" aria-hidden="true"><i class="sun__ring sun__ring--1"></i><i class="sun__ring sun__ring--2"></i><i class="sun__core"></i></div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Naye games aa gaye hain!</p>
+        <h1 id="home-title" tabindex="-1" data-i18n="hero.title">Apni pasand ke apps discover karo.</h1>
+        <p class="lead" data-i18n="hero.subtitle">Top games, kaam ke apps aur hidden gems — sab kuch ek hi jagah, bina jhanjhat ke.</p>
+
+        <form class="search" id="search-form" role="search" novalidate>
+          <label class="sr-only" for="q" data-i18n="search.label">Apps aur games search karo</label>
+          <svg class="icon search__icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+          <input id="q" name="q" type="search" autocomplete="off" data-i18n-attr="placeholder:search.placeholder" placeholder="Kuch interesting dhoondh rahe ho?">
+          <button class="btn btn--primary" type="submit" data-i18n="search.button">Search</button>
+        </form>
+
+        <p class="prompt" data-i18n="hero.prompt">Aaj kya explore karna chahoge?</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" id="cta-explore" href="#/home" data-i18n="hero.cta_explore">Explore karo</a>
+          <a class="btn btn--ghost" href="#/developer" data-i18n="hero.cta_publish">Developer ban jao</a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="chips" id="chips" role="group" data-i18n-attr="aria-label:sections.browse_categories" aria-label="Categories browse karo"></div>
+        <label class="check check--inline">
+          <input type="checkbox" id="verified-only">
+          <span data-i18n="trust.filter_verified">Sirf verified dikhao</span>
+        </label>
+
+        <div class="section-head">
+          <h2 id="grid-title"></h2>
+          <p class="muted" id="results-status" aria-live="polite"></p>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="muted" id="no-results" hidden data-i18n="search.no_results">Kuch nahi mila. Doosra keyword try karo.</p>
+        <div class="center"><button class="btn btn--ghost" id="more-btn" type="button" data-i18n="sections.more">Aur dekho</button></div>
+
+        <section id="new-section" aria-labelledby="new-title">
+          <div class="section-head"><h2 id="new-title" data-i18n="sections.new_arrivals">Naye aaye hain</h2></div>
+          <div class="grid" id="grid-new"></div>
+        </section>
+
+        <aside class="banner">
+          <div>
+            <h2 data-i18n="sections.dev_banner_title">Developer ban kar Pitara par publish karo.</h2>
+            <p data-i18n="sections.dev_banner_body">Apna app ya game Pitara par daalo aur naye logon tak pahuncho.</p>
+          </div>
+          <a class="btn btn--primary" href="#/developer" data-i18n="sections.dev_banner_cta">Developer Portal kholo</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ APP DETAILS ============ -->
+    <section class="view" data-view="app" hidden>
+      <div class="container">
+        <a class="back" href="#/home">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-back"/></svg>
+          <span data-i18n="app.back">Wapas jao</span>
+        </a>
+        <div id="app-detail"></div>
+      </div>
+    </section>
+
+    <!-- ============ WISHLIST ============ -->
+    <section class="view" data-view="wishlist" hidden>
+      <div class="container">
+        <h1 id="wishlist-title" tabindex="-1" data-i18n="lists.wishlist_title">Aapki wishlist</h1>
+        <p class="lead" data-i18n="lists.wishlist_subtitle">Jo apps aur games try karne hain, woh sab yahan hain.</p>
+        <div class="grid" id="grid-wishlist"></div>
+        <div class="empty" id="empty-wishlist" hidden>
+          <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg>
+          <h2 data-i18n="empty.wishlist_title">Aapki wishlist abhi khaali hai</h2>
+          <p data-i18n="empty.wishlist_body">Jo apps pasand aayein, unhe yahan save kar lo.</p>
+          <a class="btn btn--primary" href="#/home" data-i18n="empty.browse">Apps explore karo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="view" data-view="collection" hidden>
+      <div class="container">
+        <h1 id="collection-title" tabindex="-1" data-i18n="lists.collection_title">Aapka collection</h1>
+        <p class="lead" data-i18n="lists.collection_subtitle">Apna collection banao.</p>
+        <div class="grid" id="grid-collection"></div>
+        <div class="empty" id="empty-collection" hidden>
+          <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+          <h2 data-i18n="empty.collection_title">Aapka collection yahan dikhega</h2>
+          <p data-i18n="empty.collection_body">Download kiye hue apps aur games yahan mil jayenge.</p>
+          <a class="btn btn--primary" href="#/home" data-i18n="empty.browse">Apps explore karo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOTIFICATIONS ============ -->
+    <section class="view" data-view="notifications" hidden>
+      <div class="container container--narrow">
+        <div class="section-head">
+          <h1 id="notifications-title" tabindex="-1" data-i18n="notifications.title">Notifications</h1>
+          <button class="btn btn--ghost" id="mark-read" type="button" data-i18n="notifications.mark_read">Sab read mark karo</button>
+        </div>
+        <ul class="notes" id="notes"></ul>
+        <div class="row-actions" id="notes-more-row">
+          <button class="btn btn--ghost btn--small" id="notes-more" type="button" data-i18n="acct.notes_more" hidden>Purane dikhao</button>
+          <button class="btn btn--ghost btn--small" id="notes-clear" type="button" data-i18n="acct.notes_clear">Padhe hue hatao</button>
+        </div>
+        <div class="empty" id="notes-empty" hidden>
+          <svg class="icon icon--xl" aria-hidden="true" focusable="false"><use href="#i-bell"/></svg>
+          <p data-i18n="notifications.none">Koi naya notification nahi hai.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEVELOPER PORTAL ============ -->
+    <section class="view" data-view="developer" hidden>
+      <div class="container">
+        <h1 id="developer-title" tabindex="-1" data-i18n="dev.title">Developer Portal</h1>
+        <p class="lead" data-i18n="dev.subtitle">Apna app ya game Pitara par publish karo aur naye logon tak pahuncho.</p>
+
+        <p class="panel" id="dev-gate" role="status" hidden></p>
+        <div id="dev-main">
+        <h2 data-i18n="dev.dashboard">Dashboard</h2>
+        <div class="stats" id="dev-stats"></div>
+
+        <h2 data-i18n="dev.my_apps">Mere apps</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th scope="col" data-i18n="dev.col_app">App</th><th scope="col" data-i18n="dev.col_status">Status</th><th scope="col" data-i18n="ded.col_actions">Actions</th></tr></thead>
+            <tbody id="dev-apps-body"></tbody>
+          </table>
+        </div>
+
+        <form class="panel form" id="dev-form" novalidate>
+          <h2 data-i18n="dev.new_app">Naya app add karo</h2>
+
+          <div class="field">
+            <label for="dev-existing" data-i18n="dev.existing">Upload kaise karein</label>
+            <select id="dev-existing" name="existing"></select>
+          </div>
+
+          <div class="field">
+            <label for="dev-name" data-i18n="dev.name">App ka naam</label>
+            <input id="dev-name" name="name" type="text" autocomplete="off" aria-describedby="dev-name-error">
+            <p class="error" id="dev-name-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="dev-short" data-i18n="dev.short_desc">Chhota description</label>
+              <span class="muted" id="dev-short-count"></span>
+            </div>
+            <input id="dev-short" name="short" type="text" autocomplete="off" aria-describedby="dev-short-error">
+            <p class="error" id="dev-short-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="dev-lang" data-i18n="dev.desc_lang">Description ki language</label>
+              <select id="dev-lang" name="descLang"></select>
+            </div>
+            <div class="field">
+              <label for="dev-category" data-i18n="dev.category">Category</label>
+              <select id="dev-category" name="category"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="dev-full" data-i18n="dev.full_desc">Poora description</label>
+            <textarea id="dev-full" name="full" rows="5" aria-describedby="dev-full-hint dev-full-error"></textarea>
+            <p class="hint" id="dev-full-hint" data-i18n="dev.desc_note">Aap apni pasand ki language mein likh sakte ho. Aapki permission ke bina hum ise translate nahi karenge.</p>
+            <p class="error" id="dev-full-error" role="alert" hidden></p>
+          </div>
+
+          <label class="check">
+            <input type="checkbox" id="dev-translate" name="translate">
+            <span data-i18n="dev.translate_permission">Translation ki permission do (optional)</span>
+          </label>
+
+          <div class="field">
+            <label for="dev-version" data-i18n="dev.version">Version (jaise 1.0.0)</label>
+            <input id="dev-version" name="version" type="text" autocomplete="off" aria-describedby="dev-version-error">
+            <p class="error" id="dev-version-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="dev-vcode" data-i18n="dev.version_code">Version code (poora number, har release mein bada)</label>
+              <input id="dev-vcode" name="versionCode" type="number" min="1" step="1" inputmode="numeric" aria-describedby="dev-vcode-error">
+              <p class="error" id="dev-vcode-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="dev-sdk" data-i18n="dev.min_sdk">Minimum Android version</label>
+              <input id="dev-sdk" name="minSdk" type="number" min="1" max="40" step="1" inputmode="numeric" value="26" aria-describedby="dev-sdk-hint dev-sdk-error">
+              <p class="hint" id="dev-sdk-hint" data-i18n="dev.sdk_hint">Android API level, jaise Android 8.0 ke liye 26</p>
+              <p class="error" id="dev-sdk-error" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <fieldset class="field" aria-describedby="dev-abi-error">
+            <legend data-i18n="dev.abis">Supported CPU architectures</legend>
+            <label class="check"><input type="checkbox" name="abi" value="arm64-v8a" checked><span>arm64-v8a</span></label>
+            <label class="check"><input type="checkbox" name="abi" value="armeabi-v7a" checked><span>armeabi-v7a</span></label>
+            <label class="check"><input type="checkbox" name="abi" value="x86"><span>x86</span></label>
+            <label class="check"><input type="checkbox" name="abi" value="x86_64"><span>x86_64</span></label>
+            <p class="error" id="dev-abi-error" role="alert" hidden></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="dev-tags" data-i18n="ded.tags">Tags (comma se alag karo)</label>
+            <input id="dev-tags" name="tags" type="text" autocomplete="off" aria-describedby="dev-tags-hint dev-tags-error">
+            <p class="hint" id="dev-tags-hint" data-i18n="ded.tags_hint">Maximum 10 tags, har tag 24 characters tak. Jaise: offline, hindi, kids.</p>
+            <p class="error" id="dev-tags-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="dev-features" data-i18n="ded.features">Features (ek line mein ek)</label>
+            <textarea id="dev-features" name="features" rows="3" aria-describedby="dev-features-hint dev-features-error"></textarea>
+            <p class="hint" id="dev-features-hint" data-i18n="ded.features_hint">Maximum 10 features, har ek 2 se 80 characters ka.</p>
+            <p class="error" id="dev-features-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="dev-notes" data-i18n="dev.release_notes">Release notes</label>
+            <textarea id="dev-notes" name="notes" rows="3" maxlength="1000"></textarea>
+          </div>
+
+          <div class="field">
+            <div class="file">
+              <label class="btn btn--ghost file__btn" for="dev-build">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg>
+                <span data-i18n="dev.upload">Build upload karo</span>
+              </label>
+              <input class="file__input" id="dev-build" name="build" type="file" accept=".apk,.zip,.exe,.msi,.dmg,.deb,.appimage" aria-describedby="build-name build-hint">
+              <span class="muted" id="build-name"></span>
+            </div>
+            <p class="hint" id="build-hint" data-i18n="dev.upload_hint">Allowed: APK, ZIP, EXE, MSI, DMG, DEB, AppImage. Maximum 100 MB.</p>
+          </div>
+
+          <p class="error" id="dev-build-error" role="alert" hidden></p>
+          <p class="error" id="dev-unverified" role="alert" hidden><span data-i18n="ded.err_email_unverified">Pehle apna email verify karo, uske baad hi app submit ho sakta hai.</span> <button class="link" type="button" data-p-act="resend" data-i18n="acct.resend">Verification link dobara bhejo</button></p>
+          <div class="row-actions">
+            <button class="btn btn--primary" id="dev-submit" type="submit"><span data-i18n="dev.submit">Review ke liye bhejo</span></button>
+            <button class="btn btn--ghost" id="dev-draft" type="button"><span data-i18n="ded.save_draft">Draft ke roop mein save karo</span></button>
+          </div>
+        </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEVELOPER APP EDITOR ============ -->
+    <section class="view" data-view="dev-app" hidden>
+      <div class="container">
+        <p><a class="link" href="#/developer" data-i18n="ded.back">← Developer portal par wapas</a></p>
+        <h1 id="dev-app-title" tabindex="-1" data-i18n="ded.title">App editor</h1>
+        <div id="dev-editor"></div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS + PUBLIC PROFILE ============ -->
+    <section class="view" data-view="collections" hidden>
+      <div class="container">
+        <h1 id="collections-title" tabindex="-1" data-i18n="coll.title">Meri collections</h1>
+        <div id="collections-root"></div>
+      </div>
+    </section>
+    <section class="view" data-view="profile" hidden>
+      <div class="container">
+        <h1 id="profile-title" tabindex="-1" data-i18n="prof.title">Public profile</h1>
+        <div id="profile-root"></div>
+      </div>
+    </section>
+
+    <!-- ============ ADMIN ============ -->
+    <section class="view" data-view="admin" hidden>
+      <div class="container">
+        <h1 id="admin-title" tabindex="-1" data-i18n="admin.title">Admin Panel</h1>
+        <p class="lead" data-i18n="admin.subtitle">Review queue dekho aur Pitara ko sahi chalate raho.</p>
+        <p class="panel" id="admin-gate" role="status" hidden></p>
+        <div id="admin-main">
+          <div id="admin-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODDING STUDIO ============ -->
+    <section class="view" data-view="discover" hidden>
+      <div class="container">
+        <h1 id="discover-title" tabindex="-1" data-i18n="disc.title">Apps khojo</h1>
+        <div id="discover-root"></div>
+      </div>
+    </section>
+    <section class="view" data-view="analytics" hidden>
+      <div class="container">
+        <h1 id="analytics-title" tabindex="-1" data-i18n="ana.title">Analytics</h1>
+        <div id="analytics-root"></div>
+      </div>
+    </section>
+    <section class="view" data-view="studio" hidden>
+      <div class="container">
+        <h1 id="studio-title" tabindex="-1" data-i18n="studio.title">Pitara Modding Studio</h1>
+        <p class="lead" data-i18n="studio.subtitle">Community ke chune hue mod showcases, tutorials aur gameplay. Har video moderator approve karta hai.</p>
+        <div class="field studio__search">
+          <input id="studio-q" type="search" autocomplete="off" data-i18n-attr="placeholder:studio.search;aria-label:studio.search" placeholder="Videos search karein" aria-label="Videos search karein">
+        </div>
+        <div class="chips" id="studio-chips" role="group" data-i18n-attr="aria-label:studio.title" aria-label="Pitara Modding Studio"></div>
+        <p class="muted" id="studio-status" role="status"></p>
+        <div id="studio-rows"></div>
+        <div class="empty" id="studio-empty" hidden><p data-i18n="studio.empty">Abhi koi approved video nahi hai. Pehla video aap suggest karein!</p></div>
+        <p class="hint" data-i18n="studio.copyright">Pitara sirf dusri jagah hosted videos ke links dikhata hai. Sirf wahi content suggest karein jo share karne ki aapko permission ho. Owner link hatane ko keh sakte hain.</p>
+
+        <form class="panel form" id="studio-form" novalidate>
+          <h2 data-i18n="studio.suggest_title">Video suggest karein</h2>
+          <div class="field">
+            <label for="studio-url" data-i18n="studio.url">Video link (https)</label>
+            <input id="studio-url" name="url" type="url" inputmode="url" autocomplete="off" aria-describedby="studio-url-error">
+            <p class="error" id="studio-url-error" role="alert" hidden></p>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="studio-vtitle" data-i18n="studio.video_title">Title</label>
+              <input id="studio-vtitle" name="title" type="text" autocomplete="off" aria-describedby="studio-vtitle-error">
+              <p class="error" id="studio-vtitle-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="studio-vcat" data-i18n="studio.category">Category</label>
+              <select id="studio-vcat" name="category"></select>
+            </div>
+          </div>
+          <button class="btn btn--primary" id="studio-submit" type="submit"><span data-i18n="studio.submit">Approval ke liye bhejein</span></button>
+        </form>
+      </div>
+    </section>
+
+    <dialog class="player" id="player" aria-labelledby="player-title">
+      <div class="player__bar">
+        <h2 id="player-title"></h2>
+        <button type="button" class="icon-btn" id="player-close" data-i18n-attr="aria-label:a11y.close" aria-label="Band karo">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="player__body" id="player-body"></div>
+      <p class="hint" id="player-note" hidden data-i18n="studio.no_embed">Yeh source Pitara ke andar nahi chal sakta. Button se kholein.</p>
+      <a class="btn btn--ghost" id="player-open" target="_blank" rel="noopener noreferrer" data-i18n="studio.open_external">Original link kholein</a>
+    </dialog>
+
+    <!-- ============ LOGIN / SIGNUP ============ -->
+    <section class="view" data-view="login" hidden>
+      <div class="container container--narrow">
+        <div class="panel" data-auth="login" role="group" aria-labelledby="login-title">
+          <h1 id="login-title" tabindex="-1" data-i18n="auth.login_title">Wapas aa gaye? Login karo</h1>
+          <p class="lead" data-i18n="auth.login_subtitle">Apni wishlist aur collection dekhne ke liye login karo.</p>
+          <form id="login-form" class="form" novalidate>
+            <div class="field">
+              <label for="login-email" data-i18n="auth.email">Email</label>
+              <input id="login-email" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="login-email-error">
+              <p class="error" id="login-email-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <div class="label-row">
+                <label for="login-password" data-i18n="auth.password">Password</label>
+                <button class="link" type="button" data-toggle-password="login-password" aria-controls="login-password" data-i18n="auth.show_password">Password dikhao</button>
+              </div>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" aria-describedby="login-password-error">
+              <p class="error" id="login-password-error" role="alert" hidden></p>
+            </div>
+            <a class="link" href="#/login/forgot" data-i18n="auth.forgot">Password bhool gaye?</a>
+            <button class="btn btn--primary btn--block" type="submit"><span data-i18n="auth.login_btn">Login karo</span></button>
+          </form>
+          <p class="switch"><span data-i18n="auth.no_account">Naye ho?</span> <a class="link" href="#/login/signup" data-i18n="auth.signup_link">Account banao</a></p>
+        </div>
+
+        <div class="panel" data-auth="signup" role="group" aria-labelledby="signup-title" hidden>
+          <h1 id="signup-title" tabindex="-1" data-i18n="auth.signup_title">Apna account banao</h1>
+          <p class="lead" data-i18n="auth.signup_subtitle">Ek minute se bhi kam lagega.</p>
+          <form id="signup-form" class="form" novalidate>
+            <div class="field">
+              <label for="signup-email" data-i18n="auth.email">Email</label>
+              <input id="signup-email" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="signup-email-error">
+              <p class="error" id="signup-email-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <div class="label-row">
+                <label for="signup-password" data-i18n="auth.password">Password</label>
+                <button class="link" type="button" data-toggle-password="signup-password" aria-controls="signup-password" data-i18n="auth.show_password">Password dikhao</button>
+              </div>
+              <input id="signup-password" name="password" type="password" autocomplete="new-password" aria-describedby="signup-password-error">
+              <p class="error" id="signup-password-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="signup-confirm" data-i18n="auth.confirm_password">Password dobara likho</label>
+              <input id="signup-confirm" name="confirm" type="password" autocomplete="new-password" aria-describedby="signup-confirm-error">
+              <p class="error" id="signup-confirm-error" role="alert" hidden></p>
+            </div>
+            <label class="check">
+              <input type="checkbox" id="signup-dev" name="developer">
+              <span data-i18n="auth.signup_as_dev">Main developer ke roop mein apps publish karna chahta hoon</span>
+            </label>
+            <button class="btn btn--primary btn--block" type="submit"><span data-i18n="auth.signup_btn">Account banao</span></button>
+          </form>
+          <p class="switch"><span data-i18n="auth.have_account">Pehle se account hai?</span> <a class="link" href="#/login" data-i18n="auth.login_link">Login karo</a></p>
+        </div>
+
+        <div class="panel" data-auth="forgot" role="group" aria-labelledby="forgot-title" hidden>
+          <h1 id="forgot-title" tabindex="-1" data-i18n="acct.forgot_title">Password bhool gaye?</h1>
+          <p class="lead" data-i18n="acct.forgot_lead">Apna account email daalo, hum reset link bhej denge.</p>
+          <form id="forgot-form" class="form" novalidate>
+            <div class="field">
+              <label for="forgot-email" data-i18n="auth.email">Email</label>
+              <input id="forgot-email" type="email" inputmode="email" autocomplete="email">
+              <p class="error" id="forgot-email-error" role="alert" hidden></p>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit"><span data-i18n="acct.forgot_btn">Reset link bhejo</span></button>
+          </form>
+          <p class="note" id="forgot-done" role="status" hidden></p>
+          <p class="switch"><a class="link" href="#/login" data-i18n="auth.login_link">Login karo</a></p>
+        </div>
+
+        <div class="panel" data-auth="reset" role="group" aria-labelledby="reset-title" hidden>
+          <h1 id="reset-title" tabindex="-1" data-i18n="acct.reset_title">Naya password chuno</h1>
+          <form id="reset-form" class="form" novalidate>
+            <div class="field">
+              <label for="reset-password" data-i18n="acct.new_password">Naya password</label>
+              <input id="reset-password" type="password" autocomplete="new-password">
+              <p class="error" id="reset-password-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="reset-confirm" data-i18n="auth.confirm_password">Password dobara likho</label>
+              <input id="reset-confirm" type="password" autocomplete="new-password">
+              <p class="error" id="reset-confirm-error" role="alert" hidden></p>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit"><span data-i18n="acct.reset_btn">Naya password save karo</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SETTINGS ============ -->
+    <section class="view" data-view="settings" hidden>
+      <div class="container container--narrow">
+        <h1 id="settings-title" tabindex="-1" data-i18n="settings.title">Settings</h1>
+        <p class="lead" data-i18n="settings.account">Account settings</p>
+        <form class="panel form" id="settings-form" novalidate>
+          <h2 data-i18n="settings.profile">Profile</h2>
+          <div class="field">
+            <label for="settings-name" data-i18n="settings.display_name">Display name</label>
+            <input id="settings-name" name="name" type="text" autocomplete="name">
+          </div>
+
+          <fieldset class="fieldset">
+            <legend data-i18n="settings.language">Language</legend>
+            <p class="hint" data-i18n="settings.language_hint">Poora interface aapki chuni hui language mein dikhega.</p>
+            <div class="radios" id="settings-langs"></div>
+          </fieldset>
+
+          <button class="btn btn--primary" id="settings-submit" type="submit"><span data-i18n="settings.save">Save karo</span></button>
+        </form>
+        <div id="settings-extra"></div>
+      </div>
+    </section>
+
+    <section class="view" data-view="verify" hidden>
+      <div class="container container--narrow"><div class="panel" id="verify-root" aria-live="polite"></div></div>
+    </section>
+    <section class="view" data-view="confirm-email" hidden>
+      <div class="container container--narrow"><div class="panel" id="confirm-root" aria-live="polite"></div></div>
+    </section>
+
+    <!-- ============ HELP ============ -->
+    <section class="view" data-view="help" hidden>
+      <div class="container container--narrow">
+        <h1 id="help-title" tabindex="-1" data-i18n="help.title">Help Centre</h1>
+        <p class="lead" data-i18n="help.subtitle">Aapka sawaal kya hai? Hum madad ke liye yahin hain.</p>
+
+        <div class="search search--flat">
+          <label class="sr-only" for="help-q" data-i18n="help.search_label">Help articles search karo</label>
+          <svg class="icon search__icon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
+          <input id="help-q" type="search" autocomplete="off" data-i18n-attr="placeholder:help.search_placeholder" placeholder="Apne sawaal ka jawab dhoondho">
+        </div>
+
+        <h2 data-i18n="help.topics_title">Popular topics</h2>
+        <div class="topics">
+          <a class="topic" href="#/login"><strong data-i18n="help.topic_account">Account aur Login</strong><span data-i18n="help.topic_account_desc">Password, profile aur login mein madad.</span></a>
+          <a class="topic" href="#/collection"><strong data-i18n="help.topic_downloads">Downloads</strong><span data-i18n="help.topic_downloads_desc">Install, update aur aapka collection.</span></a>
+          <a class="topic" href="#/developer"><strong data-i18n="help.topic_publishing">Publishing</strong><span data-i18n="help.topic_publishing_desc">Apne apps submit aur manage karo.</span></a>
+        </div>
+
+        <h2 data-i18n="help.faq_title">Aksar pooche jaane wale sawaal</h2>
+        <div class="faq" id="faq">
+          <details><summary data-i18n="help.q1">Password bhool gaya, ab kya karun?</summary><p data-i18n="help.a1">Login page par “Password bhool gaye?” par tap karo, hum email par reset link bhej denge.</p></details>
+          <details><summary data-i18n="help.q2">Developer kaise ban sakte hain?</summary><p data-i18n="help.a2">Account banao, Developer Portal kholo aur apna pehla app submit karo.</p></details>
+          <details><summary data-i18n="help.q3">Kya meri description apne aap translate ho jayegi?</summary><p data-i18n="help.a3">Nahi. Aapki permission ke bina hum description translate nahi karte.</p></details>
+        </div>
+        <p class="muted" id="faq-empty" hidden data-i18n="help.no_results">Aapki search se koi article match nahi hua.</p>
+
+        <div class="banner banner--soft">
+          <div>
+            <h2 data-i18n="help.contact_title">Abhi bhi madad chahiye?</h2>
+            <p data-i18n="help.contact_body">Hamari support team ek working day ke andar reply karti hai.</p>
+          </div>
+          <a class="btn btn--primary" href="#/help" data-i18n="help.contact_cta">Support se baat karo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LEGAL ============ -->
+    <section class="view" data-view="legal" hidden>
+      <div class="container container--narrow prose">
+        <h1 id="legal-title" tabindex="-1" data-i18n="legal.title">Legal</h1>
+        <p class="hint" data-i18n="legal.review_note">Yeh placeholder text hai. Final legal copy aur uske translations apni legal team se review karwa lo.</p>
+        <article>
+          <h2 data-i18n="legal.terms_title">Terms of Use</h2>
+          <p data-i18n="legal.terms_p1">Pitara use karke aap platform ko responsibly use karne aur in terms ko follow karne ke liye agree karte ho.</p>
+          <p data-i18n="legal.terms_p2">Developers jo content, descriptions aur builds publish karte hain, unki zimmedari unki apni hoti hai.</p>
+        </article>
+        <article>
+          <h2 data-i18n="legal.privacy_title">Privacy Policy</h2>
+          <p data-i18n="legal.privacy_p1">Hum sirf wahi information lete hain jo aapka account chalane aur Pitara ko behtar banane ke liye zaroori hai.</p>
+          <p data-i18n="legal.privacy_p2">Hum aapka personal data kabhi bechte nahi, aur aap kabhi bhi ise delete karne ko keh sakte ho.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 404 ============ -->
+    <section class="view" data-view="notfound" hidden>
+      <div class="container container--narrow">
+        <div class="empty">
+          <h1 id="notfound-title" tabindex="-1" data-i18n="errors.not_found_title">Yeh page nahi mila</h1>
+          <p data-i18n="errors.not_found_body">Shayad link galat hai ya page hata diya gaya hai.</p>
+          <a class="btn btn--primary" href="#/home" data-i18n="errors.go_home">Home par jao</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#/home" aria-label="Pitara"><span class="logo__mark" aria-hidden="true"></span><span class="wordmark" aria-hidden="true" data-no-i18n><span class="wm wm--a" data-no-i18n>Suraj Hub</span><span class="wm wm--b" data-no-i18n>Pitara</span></span></a>
+        <p class="muted" data-i18n="footer.tagline">Apps aur games discover karne ki premium jagah.</p>
+        <div class="lang lang--up" data-lang-switcher></div>
+      </div>
+      <nav class="footer__cols" data-i18n-attr="aria-label:a11y.footer_nav" aria-label="Footer links">
+        <div>
+          <h2 class="footer__h" data-i18n="footer.col_explore">Explore karo</h2>
+          <ul>
+            <li><a href="#/home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#/home/apps" data-i18n="nav.apps">Apps</a></li>
+            <li><a href="#/home/games" data-i18n="nav.games">Games</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h" data-i18n="footer.col_developers">Developers</h2>
+          <ul>
+            <li><a href="#/developer" data-i18n="dev.title">Developer Portal</a></li>
+            <li><a href="#/admin" data-i18n="admin.title">Admin Panel</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h" data-i18n="footer.col_account">Account</h2>
+          <ul>
+            <li><a href="#/settings" data-i18n="settings.title">Settings</a></li>
+            <li><a href="#/wishlist" data-i18n="nav.wishlist">Wishlist</a></li>
+            <li data-user-only hidden><a href="#/collections" data-i18n="coll.nav">Collections</a></li>
+            <li><a href="#/collection" data-i18n="nav.collection">Collection</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h" data-i18n="footer.col_help">Help</h2>
+          <ul>
+            <li><a href="#/help" data-i18n="help.title">Help Centre</a></li>
+            <li><a href="#/legal" data-i18n="footer.terms">Terms of Use</a></li>
+            <li><a href="#/legal" data-i18n="footer.privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <small data-i18n="footer.copyright">© 2026 Pitara. Sab rights reserved.</small>
+    </div>
+  </footer>
+
+  <div class="toasts" id="toasts"></div>
+  <div class="sr-only" id="lumio-live" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Locale files first (central, one per language), then engine, then UI. -->
+  <div id="modal-root"></div>
+  <script src="locales/hinglish.js"></script>
+  <script src="locales/en.js"></script>
+  <script src="locales/hi.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/switcher.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/portal.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/dev-editor.js"></script>
+  <script src="js/admin-panel.js"></script>
+  <script src="js/community.js"></script>
+  <script src="js/part3.js"></script>
+</body>
+</html>
